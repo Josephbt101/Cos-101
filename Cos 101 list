@@ -1,8 +1,22 @@
 
-number=[21,23,24,25]
-provision_list=['ice cream',
-             'shoe',
-             'brush']
-print(provision_list)
-provision_list.reverse()
-print(provision_list)
+
+import java.math.BigInteger;
+
+public class Fibonacci {
+    public static void main(String[] args) {
+
+        BigInteger first = BigInteger.ZERO;
+        BigInteger second = BigInteger.ONE;
+
+        System.out.println("First 100 Fibonacci Numbers:");
+
+        for (int i = 1; i <= 100; i++) {
+
+            System.out.print(first + " ");
+
+            BigInteger next = first.add(second);
+            first = second;
+            second = next;
+        }
+    }
+}
